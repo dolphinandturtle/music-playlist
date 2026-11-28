@@ -14457,5 +14457,17 @@
         "source": "/home/user/audio/cant_sleep_vanic_remix.m4a",
         "cover": "/home/user/image/cant_sleep_vanic_remix.jpg",
         "lyrics": "/home/user/text/cant_sleep_vanic_remix.txt"
+    },
+    {
+        "title": "Magnetic (AObeats Remix)",
+        "author": ["Annabel Jones", "AObeats"],
+        "producer": "AObeats",
+        "date": "??/11/2014",
+        "attributes": ["electronic", "trap", "future bass"],
+        "language": "english",
+        "url": "https://soundcloud.com/aokamura/annabel-jones-magnetic-aobeats-remix",
+        "source": "/home/user/audio/magnetic_aobeats_remix.opus",
+        "cover": "/home/user/image/magnetic_aobeats_remix.jpg",
+        "lyrics": "/home/user/text/magnetic_aobeats_remix.txt"
     }
 ]
