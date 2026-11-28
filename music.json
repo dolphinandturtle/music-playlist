@@ -14533,5 +14533,22 @@
         "source": "/home/user/audio/is_it_a_crime.m4a",
         "cover": "/home/user/image/promise.jpg",
         "lyrics": "/home/user/text/is_it_a_crime.txt"
+    },
+    {
+        "title": "Roses",
+        "author": "Kanye West",
+        "producer": ["Kanye West", "Jon Brion"],
+        "album": "Late Registration",
+        "queue": 9,
+        "date": "30/08/2005",
+        "attributes": ["hiphop", "rap"],
+        "language": "english",
+        "tempo": "98 bpm",
+        "key": "D# minor",
+        "url": ["https://youtu.be/xNN-bC9ZjRM", "https://soundcloud.com/kanyewest/roses-album-version-explicit", "https://music.apple.com/us/song/roses/1440669209"],
+        "source": "/home/user/audio/roses.m4a",
+        "cover": "/home/user/image/late_registration.png",
+        "lyrics": "/home/user/text/roses.txt",
+        "comment": "The key of this track is uncertain"
     }
 ]
