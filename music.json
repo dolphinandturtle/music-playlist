@@ -14614,5 +14614,21 @@
         "cover": "/home/user/image/the_world_we_knew.jpg",
         "lyrics": "/home/user/text/the_world_we_knew.txt",
         "comment": "The song is probably 3/4 at 62 bpm instead of 4/4 93 bpm"
+    },
+    {
+        "title": "Wicked Game",
+        "author": "Chris Isaak",
+        "producer": "Erik Jacobsen",
+        "album": "Heart Shaped World",
+        "queue": 5,
+        "date": "13/06/1989",
+        "attributes": ["rock", "soft rock"],
+        "language": "english",
+        "tempo": "112 bpm",
+        "key": "A major",
+        "url": ["https://youtu.be/rslMMY64BVg", "https://music.apple.com/us/song/wicked-game/6785859394"],
+        "source": "/home/user/audio/wicked_game.m4a",
+        "cover": "/home/user/image/heart_shaped_world.jpg",
+        "lyrics": "/home/user/text/wicked_game.txt"
     }
 ]
