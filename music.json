@@ -14550,5 +14550,22 @@
         "cover": "/home/user/image/late_registration.png",
         "lyrics": "/home/user/text/roses.txt",
         "comment": "The key of this track is uncertain"
+    },
+    {
+        "title": "L'homme méthode",
+        "author": "Freeze Corleone",
+        "producer": ["Ocho", "Flem"],
+        "album": "ADC",
+        "queue": 8,
+        "date": "11/09/2023",
+        "attributes": ["hip-hop", "boombap"],
+        "language": "french",
+        "tempo": "83 bpm",
+        "key": "C# minor",
+        "url": ["https://youtu.be/HXqzsI4Pz40", "https://music.apple.com/us/song/lhomme-m%C3%A9thode/1706716262"],
+        "source": "/home/user/audio/lhomme_methode.m4a",
+        "cover": "/home/user/image/adc.jpg",
+        "lyrics": "/home/user/text/lhomme_methode.txt",
+        "comment": "Shoutout to Lorenzo my brother, he put me onto this"
     }
 ]
