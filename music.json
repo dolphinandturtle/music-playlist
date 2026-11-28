@@ -14517,5 +14517,21 @@
         "source": "/home/user/audio/like_a_tattoo.m4a",
         "cover": "/home/user/image/love_deluxe.jpg",
         "lyrics": "/home/user/text/like_a_tattoo.txt"
-    }    
+    },
+    {
+        "title": "Is It a Crime",
+        "author": "Sade",
+        "producer": "Robin Millar",
+        "album": "Promise",
+        "queue": 1,
+        "date": "04/11/1985",
+        "attributes": ["soul", "r&b", "jazz"],
+        "language": "english",
+        "tempo": "122 bpm",
+        "key": "C minor",
+        "url": ["https://youtu.be/uScPm9AQYjw", "https://music.apple.com/us/song/is-it-a-crime/211677358"],
+        "source": "/home/user/audio/is_it_a_crime.m4a",
+        "cover": "/home/user/image/promise.jpg",
+        "lyrics": "/home/user/text/is_it_a_crime.txt"
+    }
 ]
