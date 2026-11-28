@@ -14501,5 +14501,21 @@
         "source": "/home/user/audio/pearls.opus",
         "cover": "/home/user/image/love_deluxe.jpg",
         "lyrics": "/home/user/text/pearls.txt"
-    }
+    },
+    {
+        "title": "Like a Tattoo",
+        "author": "Sade",
+        "producer": ["Sade", "Mike Pela"],
+        "album": "Love Deluxe",
+        "queue": 4,
+        "date": "26/10/1992",
+        "attributes": ["soul", "r&b"],
+        "language": "english",
+        "tempo": "136 bpm",
+        "key": "C minor",
+        "url": ["https://youtu.be/mVDQ-_PfFX8", "https://music.apple.com/us/song/like-a-tattoo/158796590"],
+        "source": "/home/user/audio/like_a_tattoo.m4a",
+        "cover": "/home/user/image/love_deluxe.jpg",
+        "lyrics": "/home/user/text/like_a_tattoo.txt"
+    }    
 ]
