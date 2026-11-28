@@ -14567,5 +14567,20 @@
         "cover": "/home/user/image/adc.jpg",
         "lyrics": "/home/user/text/lhomme_methode.txt",
         "comment": "Shoutout to Lorenzo my brother, he put me onto this"
+    },
+    {
+        "title": "dead season",
+        "author": "Nujabes",
+        "producer": "Nujabes",
+        "album": "Samurai Champloo Music Record: Impression",
+        "queue": 12,
+        "date": "22/09/2004",
+        "attributes": ["hiphop", "instrumental"],
+        "language": "instrumental",
+        "tempo": "106 bpm",
+        "key": "C# major",
+        "url": ["https://youtu.be/Lh-rolwcCGI", "https://music.apple.com/us/song/dead-season/1721843324"],
+        "source": "/home/user/audio/dead_season.m4a",
+        "cover": "/home/user/image/samurai_champloo_impression.jpg"
     }
 ]
