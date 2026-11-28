@@ -14597,5 +14597,22 @@
         "url": ["https://youtu.be/Bi5kyehmeaY", "https://music.apple.com/us/song/world-without-words/1721843326"],
         "source": "/home/user/audio/world_without_words.m4a",
         "cover": "/home/user/image/samurai_champloo_impression.jpg"
+    },
+    {
+        "title": "The World We Knew (Over and Over)",
+        "author": "Frank Sinatra",
+        "producer": "Jimmy Bowen",
+        "album": "The World We Knew",
+        "queue": 1,
+        "date": "??/08/1967",
+        "attributes": ["jazz", "pop"],
+        "language": "english",
+        "tempo": "93 bpm",
+        "key": "A# minor",
+        "url": ["https://youtu.be/dthgRdTf0Ds", "https://music.apple.com/us/song/the-world-we-knew-over-and-over/1443454172"],
+        "source": "/home/user/audio/the_world_we_knew.m4a",
+        "cover": "/home/user/image/the_world_we_knew.jpg",
+        "lyrics": "/home/user/text/the_world_we_knew.txt",
+        "comment": "The song is probably 3/4 at 62 bpm instead of 4/4 93 bpm"
     }
 ]
