@@ -14630,5 +14630,16 @@
         "source": "/home/user/audio/wicked_game.m4a",
         "cover": "/home/user/image/heart_shaped_world.jpg",
         "lyrics": "/home/user/text/wicked_game.txt"
+    },
+    {
+        "title": "Shimmer Study No. 1",
+        "author": "Levi McClain",
+        "producer": "Levi McClain",
+        "date": "22/09/2025",
+        "attributes": ["instrumental", "jazz", "piano", "microtonal"],
+        "language": "instrumental",
+        "url": ["https://youtu.be/jxx68w5dtTg", "https://music.apple.com/us/song/shimmer-study-no-1/1841833978"],
+        "source": "/home/user/audio/shimmer_study_no_1.m4a",
+        "cover": "/home/user/image/shimmer_study_no_1.jpg"
     }
 ]
