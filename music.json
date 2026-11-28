@@ -14582,5 +14582,20 @@
         "url": ["https://youtu.be/Lh-rolwcCGI", "https://music.apple.com/us/song/dead-season/1721843324"],
         "source": "/home/user/audio/dead_season.m4a",
         "cover": "/home/user/image/samurai_champloo_impression.jpg"
+    },
+    {
+        "title": "world without words",
+        "author": "Nujabes",
+        "producer": "Nujabes",
+        "album": "Samurai Champloo Music Record: Impression",
+        "queue": 14,
+        "date": "22/09/2004",
+        "attributes": ["hiphop", "instrumental"],
+        "language": "instrumental",
+        "tempo": "110 bpm",
+        "key": "B minor",
+        "url": ["https://youtu.be/Bi5kyehmeaY", "https://music.apple.com/us/song/world-without-words/1721843326"],
+        "source": "/home/user/audio/world_without_words.m4a",
+        "cover": "/home/user/image/samurai_champloo_impression.jpg"
     }
 ]
