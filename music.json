@@ -14485,5 +14485,21 @@
         "source": "/home/user/audio/left_and_right.m4a",
         "cover": "/home/user/image/voodoo.jpg",
         "lyrics": "/home/user/text/left_and_right.txt"
+    },
+    {
+        "title": "Pearls",
+        "author": "Sade",
+        "producer": ["Sade", "Mike Pela"],
+        "album": "Love Deluxe",
+        "queue": 7,
+        "date": "26/10/1992",
+        "attributes": ["soul", "r&b"],
+        "language": "english",
+        "tempo": "86 bpm",
+        "key": "G minor",
+        "url": ["https://youtu.be/JcljzvUgoAQ", "https://music.apple.com/us/song/pearls/158796836"],
+        "source": "/home/user/audio/pearls.opus",
+        "cover": "/home/user/image/love_deluxe.jpg",
+        "lyrics": "/home/user/text/pearls.txt"
     }
 ]
