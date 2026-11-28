@@ -10943,7 +10943,7 @@
         "url": ["https://youtu.be/Om6YoJy199E", "https://music.apple.com/us/song/b-i-b-l-e-basic-instructions-before-leaving-earth/1440836434"],
         "source": "/home/user/audio/bible.m4a",
         "cover": "/home/user/image/liquid_swords.png",
-        "comments": "The beat sampled 'Our Love Has Died' by 'Ohio Players'"
+        "comment": "The beat sampled 'Our Love Has Died' by 'Ohio Players'"
     },
     {
         "title": "Kick The Tragedy",
@@ -14284,7 +14284,7 @@
         "source": "/home/user/audio/firestarter.m4a",
         "cover": "/home/user/image/firestarter.png",
         "lyrics": "/home/user/text/firestarter.txt",
-        "commenti": "Grazie Chiara"
+        "comment": "Grazie Chiara"
     },
     {
         "title": "I Gotta Find Peace of Mind (Live)",
@@ -14301,7 +14301,7 @@
         "source": "/home/user/audio/i_gotta_find_peace_of_mind.m4a",
         "cover": "/home/user/image/mtv_unplugged_2.jpg",
         "lyrics": "/home/user/text/i_gotta_find_peace_of_mind.txt",
-        "commenti": "Grazie Clo"
+        "comment": "Grazie Clo"
     },
     {
         "title": "La Gatta",
@@ -14316,7 +14316,7 @@
         "source": "/home/user/audio/la_gatta.opus",
         "cover": "/home/user/image/gino_paoli.jpg",
         "lyrics": "/home/user/text/la_gatta.txt",
-        "commenti": "Grazie Clo"
+        "comment": "Grazie Clo"
     },
     {
         "title": "傷口にお砂糖 (Sugar on the Wound)",
