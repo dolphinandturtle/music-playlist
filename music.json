@@ -14469,5 +14469,21 @@
         "source": "/home/user/audio/magnetic_aobeats_remix.opus",
         "cover": "/home/user/image/magnetic_aobeats_remix.jpg",
         "lyrics": "/home/user/text/magnetic_aobeats_remix.txt"
+    },
+    {
+        "title": "Left & Right",
+        "author": ["D'Angelo", "Method Man", "Redman"],
+        "producer": "D'Angelo",
+        "album": "Voodoo",
+        "queue": 3,
+        "date": "25/01/2000",
+        "attributes": ["neo-soul", "r&b", "hip-hop"],
+        "language": "english",
+        "tempo": "92 bpm",
+        "key": "F minor",
+        "url": ["https://youtu.be/HGhqxzEzjV0", "https://music.apple.com/us/song/left-and-right-feat-redman-and-method-man/1440841735"],
+        "source": "/home/user/audio/left_and_right.m4a",
+        "cover": "/home/user/image/voodoo.jpg",
+        "lyrics": "/home/user/text/left_and_right.txt"
     }
 ]
