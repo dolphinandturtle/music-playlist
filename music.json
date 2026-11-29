@@ -14641,5 +14641,21 @@
         "url": ["https://youtu.be/jxx68w5dtTg", "https://music.apple.com/us/song/shimmer-study-no-1/1841833978"],
         "source": "/home/user/audio/shimmer_study_no_1.m4a",
         "cover": "/home/user/image/shimmer_study_no_1.jpg"
+    },
+    {
+        "title": "Down Under",
+        "author": "Men At Work",
+        "producer": "Peter McIan",
+        "album": "Business As Usual",
+        "queue": 3,
+        "date": "09/11/1981",
+        "attributes": ["rock", "new wave"],
+        "language": "english",
+        "tempo": "107 bpm",
+        "key": "B minor",
+        "url": ["https://youtu.be/hfmxO-HQ5rU", "https://music.apple.com/us/song/down-under/282960968"],
+        "source": "/home/user/audio/down_under.m4a",
+        "cover": "/home/user/image/business_as_usual.jpg",
+        "lyrics": "/home/user/text/down_under.txt"
     }
 ]
