@@ -14657,5 +14657,21 @@
         "source": "/home/user/audio/down_under.m4a",
         "cover": "/home/user/image/business_as_usual.jpg",
         "lyrics": "/home/user/text/down_under.txt"
+    },
+    {
+        "title": "Na Boca do Sol",
+        "author": ["Arthur Verocai", "Vitor Martins"],
+        "producer": "Arthur Verocai",
+        "album": "Arthur Verocai",
+        "queue": 7,
+        "date": "??/??/1972",
+        "attributes": ["mpb", "jazz", "funk"],
+        "language": "portuguese",
+        "tempo": "141 bpm",
+        "key": "B minor",
+        "url": ["https://youtu.be/4QA2PFyMTCY", "https://music.apple.com/us/song/na-boca-do-sol/495578539"],
+        "source": "/home/user/audio/na_boca_do_sol.m4a",
+        "cover": "/home/user/image/arthur_verocai.jpg",
+        "lyrics": "/home/user/text/na_boca_do_sol.txt"
     }
 ]
