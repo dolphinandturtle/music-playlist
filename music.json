@@ -14939,5 +14939,20 @@
         "source": "/home/user/audio/a_long_walk.m4a",
         "cover": "/home/user/image/who_is_jill_scott.jpg",
         "lyrics": "/home/user/text/a_long_walk.txt"
+    },
+    {
+        "title": "Memories of Green",
+        "author": "Vangelis",
+        "producer": "Vangelis",
+        "album": "See You Later",
+        "queue": 3,
+        "date": "??/11/1980",
+        "attributes": ["electronic", "ambient", "piano"],
+        "language": "instrumental",
+        "tempo": "159 bpm",
+        "key": "D major",
+        "url": ["https://youtu.be/4ERsVTy2wSw", "https://music.apple.com/dz/song/memories-of-green/1442488265"],
+        "source": "/home/user/audio/memories_of_green.m4a",
+        "cover": "/home/user/image/see_you_later.jpg"
     }
 ]
