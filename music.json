@@ -14795,5 +14795,21 @@
         "source": "/home/user/audio/ex_factor.m4a",
         "cover": "/home/user/image/the_miseducation_of_lauryn_hill.jpg",
         "lyrics": "/home/user/text/ex_factor.txt"
+    },
+    {
+        "title": "Tell Me",
+        "author": "Groove Theory",
+        "producer": "Bryce Wilson",
+        "album": "Groove Theory",
+        "queue": 6,
+        "date": "24/10/1995",
+        "attributes": ["r&b", "neo-soul"],
+        "language": "english",
+        "tempo": "93 bpm",
+        "key": "F# minor",
+        "url": ["https://youtu.be/munm6lzoR3I", "https://music.apple.com/us/song/tell-me/157330334"],
+        "source": "/home/user/audio/tell_me.m4a",
+        "cover": "/home/user/image/groove_theory.jpg",
+        "lyrics": "/home/user/text/tell_me.txt"
     }
 ]
