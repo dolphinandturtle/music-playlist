@@ -14763,5 +14763,21 @@
         "source": "/home/user/audio/space_cowboy.m4a",
         "cover": "/home/user/image/the_return_of_the_space_cowboy.jpg",
         "lyrics": "/home/user/text/space_cowboy.txt"
+    },
+    {
+        "title": "Didn't Cha Know",
+        "author": "Erykah Badu",
+        "producer": ["J Dilla", "Erykah Badu"],
+        "album": "Mama's Gun",
+        "queue": 2,
+        "date": "21/11/2000",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "135 bpm",
+        "key": "D# minor",
+        "url": ["https://youtu.be/b4fCymLkgOQ", "https://music.apple.com/bb/song/didnt-cha-know/1440756135"],
+        "source": "/home/user/audio/didnt_cha_know.m4a",
+        "cover": "/home/user/image/mamas_gun.jpg",
+        "lyrics": "/home/user/text/didnt_cha_know.txt"
     }
 ]
