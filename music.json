@@ -14859,5 +14859,21 @@
         "source": "/home/user/audio/what_you_wont_do_for_love.m4a",
         "cover": "/home/user/image/bobby_caldwell.jpg",
         "lyrics": "/home/user/text/what_you_wont_do_for_love.txt"
+    },
+    {
+        "title": "Say Yes",
+        "author": "Floetry",
+        "producer": "Andre Harris",
+        "album": "Floetic",
+        "queue": 8,
+        "date": "01/10/2002",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "118 bpm",
+        "key": "F minor",
+        "url": ["https://youtu.be/vTFg3QjSfw4", "https://music.apple.com/us/song/say-yes/1440756265"],
+        "source": "/home/user/audio/say_yes.m4a",
+        "cover": "/home/user/image/floetic.jpg",
+        "lyrics": "/home/user/text/say_yes.txt"
     }
 ]
