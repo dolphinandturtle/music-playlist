@@ -14811,5 +14811,21 @@
         "source": "/home/user/audio/tell_me.m4a",
         "cover": "/home/user/image/groove_theory.jpg",
         "lyrics": "/home/user/text/tell_me.txt"
+    },
+    {
+        "title": "Butterflies (Demo Version)",
+        "author": ["Floetry", "Andre Harris"],
+        "producer": "Andre Harris",
+        "album": "Floetic",
+        "queue": 15,
+        "date": "01/10/2002",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "90 bpm",
+        "key": "Ab major",
+        "url": ["https://youtu.be/tVjhyiNvF5U", "https://music.apple.com/us/song/butterflies-demo-version/1440756374"],
+        "source": "/home/user/audio/butterflies_demo_version.m4a",
+        "cover": "/home/user/image/floetic.jpg",
+        "lyrics": "/home/user/text/butterflies_demo_version.txt"
     }
 ]
