@@ -14891,5 +14891,21 @@
         "source": "/home/user/audio/mr_me_too.m4a",
         "cover": "/home/user/image/hell_hath_no_fury.jpg",
         "lyrics": "/home/user/text/mr_me_too.txt"
+    },
+    {
+        "title": "Giving You More",
+        "author": "Aaliyah",
+        "producer": "J. Dibbs",
+        "album": "One In A Million",
+        "queue": 10,
+        "date": "13/08/1996",
+        "attributes": ["r&b"],
+        "language": "english",
+        "tempo": "180 bpm",
+        "key": "C# minor",
+        "url": ["https://youtu.be/muQBHxuDOB0", "https://music.apple.com/us/song/giving-you-more/1769721524"],
+        "source": "/home/user/audio/giving_you_more.m4a",
+        "cover": "/home/user/image/one_in_a_million.jpg",
+        "lyrics": "/home/user/text/giving_you_more.txt"
     }
 ]
