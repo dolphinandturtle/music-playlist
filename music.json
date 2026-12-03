@@ -14747,5 +14747,21 @@
         "source": "/home/user/audio/heaven_can_wait.m4a",
         "cover": "/home/user/image/invincible.jpg",
         "lyrics": "/home/user/text/heaven_can_wait.txt"
+    },
+    {
+        "title": "Space Cowboy",
+        "author": "Jamiroquai",
+        "producer": ["Jay Kay", "Mike Nielsen"],
+        "album": "The Return of the Space Cowboy",
+        "queue": 11,
+        "date": "17/10/1994",
+        "attributes": ["funk", "jazz"],
+        "language": "english",
+        "tempo": "110 bpm",
+        "key": "A# minor",
+        "url": ["https://youtu.be/haRHXaphJpU", "https://music.apple.com/us/song/space-cowboy/600897223"],
+        "source": "/home/user/audio/space_cowboy.m4a",
+        "cover": "/home/user/image/the_return_of_the_space_cowboy.jpg",
+        "lyrics": "/home/user/text/space_cowboy.txt"
     }
 ]
