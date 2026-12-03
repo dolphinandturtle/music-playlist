@@ -14673,5 +14673,21 @@
         "source": "/home/user/audio/na_boca_do_sol.m4a",
         "cover": "/home/user/image/arthur_verocai.jpg",
         "lyrics": "/home/user/text/na_boca_do_sol.txt"
+    },
+    {
+        "title": "Shit, Damn, Motherfucker",
+        "author": "D'Angelo",
+        "producer": ["D'Angelo", "Bob Power"],
+        "album": "Brown Sugar",
+        "queue": 5,
+        "date": "03/07/1995",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "81 bpm",
+        "key": "G major",
+        "url": ["https://youtu.be/FzKo5twEKIw", "https://music.apple.com/us/song/1440842308"],
+        "source": "/home/user/audio/shit_damn_motherfucker.m4a",
+        "cover": "/home/user/image/brown_sugar.jpg",
+        "lyrics": "/home/user/text/shit_damn_motherfucker.txt"
     }
 ]
