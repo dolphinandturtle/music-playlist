@@ -14701,5 +14701,21 @@
         "source": "/home/user/audio/dilla_freestyle_denzel.opus",
         "cover": "/home/user/image/dilla_freestyle_denzel.jpg",
         "lyrics": "/home/user/text/dilla_freestyle_denzel.txt"
+    },
+    {
+        "title": "Streets Don't Change",
+        "author": ["The Alchemist", "Conway the Machine"],
+        "producer": "The Alchemist",
+        "album": "LIQUID FORM",
+        "queue": 3,
+        "date": "19/06/2026",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "80 bpm",
+        "key": "F# minor",
+        "url": ["https://youtu.be/gc5-227mEng", "https://music.apple.com/us/song/streets-dont-change-feat-conway-the-machine/6778615177"],
+        "source": "/home/user/audio/streets_dont_change.m4a",
+        "cover": "/home/user/image/liquid_form.jpg",
+        "lyrics": "/home/user/text/streets_dont_change.txt"
     }
 ]
