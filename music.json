@@ -14923,5 +14923,21 @@
         "source": "/home/user/audio/you_dont_know_my_name.m4a",
         "cover": "/home/user/image/the_diary_of_alicia_keys.jpg",
         "lyrics": "/home/user/text/you_dont_know_my_name.txt"
+    },
+    {
+        "title": "A Long Walk",
+        "author": ["Jill Scott", "Andre Harris"],
+        "producer": "Dre & Vidal",
+        "album": "Who Is Jill Scott? Words and Sounds Vol. 1",
+        "queue": 5,
+        "date": "18/07/2000",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "76 bpm",
+        "key": "F# minor",
+        "url": ["https://youtu.be/HaLgFY7jMiA", "https://music.apple.com/us/song/a-long-walk/32332424"],
+        "source": "/home/user/audio/a_long_walk.m4a",
+        "cover": "/home/user/image/who_is_jill_scott.jpg",
+        "lyrics": "/home/user/text/a_long_walk.txt"
     }
 ]
