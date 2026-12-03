@@ -14779,5 +14779,21 @@
         "source": "/home/user/audio/didnt_cha_know.m4a",
         "cover": "/home/user/image/mamas_gun.jpg",
         "lyrics": "/home/user/text/didnt_cha_know.txt"
+    },
+    {
+        "title": "Ex-Factor",
+        "author": "Lauryn Hill",
+        "producer": "Lauryn Hill",
+        "album": "The Miseducation of Lauryn Hill",
+        "queue": 3,
+        "date": "25/08/1998",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "80 bpm",
+        "key": "D# minor",
+        "url": ["https://youtu.be/VfFykVr0eL8", "https://music.apple.com/us/song/ex-factor/1276760746"],
+        "source": "/home/user/audio/ex_factor.m4a",
+        "cover": "/home/user/image/the_miseducation_of_lauryn_hill.jpg",
+        "lyrics": "/home/user/text/ex_factor.txt"
     }
 ]
