@@ -14875,5 +14875,21 @@
         "source": "/home/user/audio/say_yes.m4a",
         "cover": "/home/user/image/floetic.jpg",
         "lyrics": "/home/user/text/say_yes.txt"
+    },
+    {
+        "title": "Mr. Me Too",
+        "author": ["Clipse", "Pharrell Williams"],
+        "producer": "The Neptunes",
+        "album": "Hell Hath No Fury",
+        "queue": 3,
+        "date": "28/11/2006",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "91 bpm",
+        "key": "G major",
+        "url": ["https://youtu.be/tRtEZuFhFwc", "https://music.apple.com/us/song/mr-me-too/204866056"],
+        "source": "/home/user/audio/mr_me_too.m4a",
+        "cover": "/home/user/image/hell_hath_no_fury.jpg",
+        "lyrics": "/home/user/text/mr_me_too.txt"
     }
 ]
