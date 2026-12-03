@@ -14827,5 +14827,21 @@
         "source": "/home/user/audio/butterflies_demo_version.m4a",
         "cover": "/home/user/image/floetic.jpg",
         "lyrics": "/home/user/text/butterflies_demo_version.txt"
+    },
+    {
+        "title": "Kiss of Life",
+        "author": "Sade",
+        "producer": ["Sade", "Mike Pela"],
+        "album": "Love Deluxe",
+        "queue": 5,
+        "date": "26/10/1992",
+        "attributes": ["soul", "r&b"],
+        "language": "english",
+        "tempo": "97 bpm",
+        "key": "F# minor",
+        "url": ["https://youtu.be/4MOzk7-6j-I", "https://music.apple.com/us/song/kiss-of-life/158796603"],
+        "source": "/home/user/audio/kiss_of_life.m4a",
+        "cover": "/home/user/image/love_deluxe.jpg",
+        "lyrics": "/home/user/text/kiss_of_life.txt"
     }
 ]
