@@ -14717,5 +14717,19 @@
         "source": "/home/user/audio/streets_dont_change.m4a",
         "cover": "/home/user/image/liquid_form.jpg",
         "lyrics": "/home/user/text/streets_dont_change.txt"
+    },
+    {
+        "title": "Nice Shoes",
+        "author": "Steve Lacy",
+        "producer": ["Steve Lacy", "Nick Weiss", "Matthew Castellanos"],
+        "date": "15/08/2025",
+        "attributes": ["r&b", "alternative", "dnb"],
+        "language": "english",
+        "tempo": "136 bpm",
+        "key": "C# minor",
+        "url": ["https://youtu.be/8czcCKe_mEE", "https://music.apple.com/us/song/nice-shoes/1832602932", "https://soundcloud.com/steevlacy/nice-shoes"],
+        "source": "/home/user/audio/nice_shoes.m4a",
+        "cover": "/home/user/image/nice_shoes.jpg",
+        "lyrics": "/home/user/text/nice_shoes.txt"
     }
 ]
