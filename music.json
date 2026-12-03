@@ -14689,5 +14689,17 @@
         "source": "/home/user/audio/shit_damn_motherfucker.m4a",
         "cover": "/home/user/image/brown_sugar.jpg",
         "lyrics": "/home/user/text/shit_damn_motherfucker.txt"
+    },
+    {
+        "title": "DILLA FREESTYLE",
+        "author": "Denzel Curry",
+        "producer": "J Dilla",
+        "date": "28/11/2026",
+        "attributes": ["hiphop", "rap"],
+        "language": "english",
+        "url": ["https://youtu.be/w6CE6dv-HM8"],
+        "source": "/home/user/audio/dilla_freestyle_denzel.opus",
+        "cover": "/home/user/image/dilla_freestyle_denzel.jpg",
+        "lyrics": "/home/user/text/dilla_freestyle_denzel.txt"
     }
 ]
