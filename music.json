@@ -14954,5 +14954,21 @@
         "url": ["https://youtu.be/4ERsVTy2wSw", "https://music.apple.com/dz/song/memories-of-green/1442488265"],
         "source": "/home/user/audio/memories_of_green.m4a",
         "cover": "/home/user/image/see_you_later.jpg"
+    },
+    {
+        "title": "Matrimony: Maybe You",
+        "author": "Maxwell",
+        "producer": ["Maxwell", "Stuart Matthewman"],
+        "album": "Embrya",
+        "queue": 6,
+        "date": "30/06/1998",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "96 bpm",
+        "key": "C# major",
+        "url": ["https://youtu.be/VLw2osDj9V0", "https://music.apple.com/it/song/matrimony-maybe-you-remastered-2018/1437600322", "https://soundcloud.com/maxwellmusze/matrimony-maybe-you"],
+        "source": "/home/user/audio/matrimony_maybe_you.m4a",
+        "cover": "/home/user/image/embrya.jpg",
+        "lyrics": "/home/user/text/matrimony_maybe_you.txt"
     }
 ]
