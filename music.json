@@ -14970,5 +14970,21 @@
         "source": "/home/user/audio/matrimony_maybe_you.m4a",
         "cover": "/home/user/image/embrya.jpg",
         "lyrics": "/home/user/text/matrimony_maybe_you.txt"
+    },
+    {
+        "title": "HYPNOTIZE",
+        "author": "XG",
+        "producer": ["JAKOPS", "CHANCELLOR"],
+        "album": "THE CORE - 核",
+        "queue": 6,
+        "date": "23/01/2026",
+        "attributes": ["pop", "dance", "house"],
+        "language": "english",
+        "tempo": "128 bpm",
+        "key": "A# minor",
+        "url": ["https://youtu.be/0qr0Q2OIsKc", "https://music.apple.com/us/song/hypnotize/1861009528"],
+        "source": "/home/user/audio/hypnotize.m4a",
+        "cover": "/home/user/image/the_core.jpg",
+        "lyrics": "/home/user/text/hypnotize.txt"
     }
 ]
