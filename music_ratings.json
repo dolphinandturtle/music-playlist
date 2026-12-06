@@ -1,0 +1,564 @@
+{
+  "format": "music-plot-ratings",
+  "version": 1,
+  "music_file": "music.json",
+  "range": [
+    -1.0,
+    1.0
+  ],
+  "items": {
+    "/home/user/audio/think.flac": {
+      "title": "Think",
+      "artist": "Vanilla",
+      "source": "/home/user/audio/think.flac",
+      "affinity": 0.0,
+      "energy": 0.0081
+    },
+    "/home/user/audio/count_your_blessings.flac": {
+      "title": "COUNT YOUR BLESSINGS",
+      "artist": "$uicideboy$",
+      "source": "/home/user/audio/count_your_blessings.flac",
+      "affinity": 0.0001,
+      "energy": 0.4465
+    },
+    "/home/user/audio/geordan_favors.flac": {
+      "title": "Geordan Favors",
+      "artist": "Isaiah Rashad, Deante' Hitchcock",
+      "source": "/home/user/audio/geordan_favors.flac",
+      "affinity": -0.0004,
+      "energy": 0.3011
+    },
+    "/home/user/audio/judgment_night_biohazard.mp3": {
+      "title": "Judgment Night",
+      "artist": "Biohazard, Onyx",
+      "source": "/home/user/audio/judgment_night_biohazard.mp3",
+      "affinity": 0.0001,
+      "energy": 0.6647
+    },
+    "/home/user/audio/all_of_a_sudden.mp3": {
+      "title": "All of a Sudden",
+      "artist": "COSMIC, SYNC, NOAX",
+      "source": "/home/user/audio/all_of_a_sudden.mp3",
+      "affinity": 0.0201,
+      "energy": 0.6617
+    },
+    "/home/user/audio/century.m4a": {
+      "title": "Century",
+      "artist": "EsDeeKid",
+      "source": "/home/user/audio/century.m4a",
+      "affinity": 0.015,
+      "energy": 0.6635
+    },
+    "/home/user/audio/life_goes_on.flac": {
+      "title": "Life Goes On",
+      "artist": "Lord Apex",
+      "source": "/home/user/audio/life_goes_on.flac",
+      "affinity": 0.0001,
+      "energy": 0.2855
+    },
+    "/home/user/audio/challenge_ginseng.m4a": {
+      "title": "Challenge",
+      "artist": "zaya",
+      "source": "/home/user/audio/challenge_ginseng.m4a",
+      "affinity": 0.0,
+      "energy": 0.8093
+    },
+    "/home/user/audio/blind.m4a": {
+      "title": "Blind",
+      "artist": "KoRn",
+      "source": "/home/user/audio/blind.m4a",
+      "affinity": 0.0001,
+      "energy": 0.7725
+    },
+    "/home/user/audio/the_carpenter.flac": {
+      "title": "The Carpenter",
+      "artist": "Homeboy Sandman",
+      "source": "/home/user/audio/the_carpenter.flac",
+      "affinity": 0.0,
+      "energy": 0.5015
+    },
+    "/home/user/audio/il_mio_amico.m4a": {
+      "title": "IL MIO AMICO",
+      "artist": "Noyz Narcos, Kid Yugi",
+      "source": "/home/user/audio/il_mio_amico.m4a",
+      "affinity": 0.0003,
+      "energy": 0.512
+    },
+    "/home/user/audio/medicine.m4a": {
+      "title": "medicine (Remix)",
+      "artist": "ameer van",
+      "source": "/home/user/audio/medicine.m4a",
+      "affinity": 0.0005,
+      "energy": 0.3734
+    },
+    "/home/user/audio/secrets.mp3": {
+      "title": "Secret",
+      "artist": "Tiësto, KSHMR",
+      "source": "/home/user/audio/secrets.mp3",
+      "affinity": 0.0001,
+      "energy": 0.7462
+    },
+    "/home/user/audio/its_alright.flac": {
+      "title": "It's Alright",
+      "artist": "Tep No",
+      "source": "/home/user/audio/its_alright.flac",
+      "affinity": 0.0001,
+      "energy": 0.738
+    },
+    "/home/user/audio/burn.m4a": {
+      "title": "Burn",
+      "artist": "Hex Cougar",
+      "source": "/home/user/audio/burn.m4a",
+      "affinity": 0.0002,
+      "energy": 0.7356
+    },
+    "/home/user/audio/batman.opus": {
+      "title": "Batman",
+      "artist": "Dropkillers",
+      "source": "/home/user/audio/batman.opus",
+      "affinity": 0.0001,
+      "energy": 0.7413
+    },
+    "/home/user/audio/hello_juliet.flac": {
+      "title": "Hello Juliet",
+      "artist": "Clarion",
+      "source": "/home/user/audio/hello_juliet.flac",
+      "affinity": 0.0,
+      "energy": 0.7146
+    },
+    "/home/user/audio/change_flyingfish.m4a": {
+      "title": "change",
+      "artist": "flyingfish",
+      "source": "/home/user/audio/change_flyingfish.m4a",
+      "affinity": 0.0,
+      "energy": 0.7134
+    },
+    "/home/user/audio/sexyvillain2.m4a": {
+      "title": "SEXYVILLAIN2",
+      "artist": "embryo, bisque",
+      "source": "/home/user/audio/sexyvillain2.m4a",
+      "affinity": 0.0,
+      "energy": 0.6303
+    },
+    "/home/user/audio/unforgiven_kros.flac": {
+      "title": "UNFORGIVEN",
+      "artist": "KROS, FATE, DEVILDOPE",
+      "source": "/home/user/audio/unforgiven_kros.flac",
+      "affinity": 0.0,
+      "energy": 0.4539
+    },
+    "/home/user/audio/when_in_rome.flac": {
+      "title": "When in Rome",
+      "artist": "Mac Miller",
+      "source": "/home/user/audio/when_in_rome.flac",
+      "affinity": -0.0001,
+      "energy": 0.6532
+    },
+    "/home/user/audio/worst_city_on_earth.m4a": {
+      "title": "worst city on earth",
+      "artist": "Saber Bourne, SUNDAY, 808mystic",
+      "source": "/home/user/audio/worst_city_on_earth.m4a",
+      "affinity": 0.0,
+      "energy": 0.3099
+    },
+    "/home/user/audio/die_young.m4a": {
+      "title": "Die Young",
+      "artist": "INTERWORLD, Tsunami J.",
+      "source": "/home/user/audio/die_young.m4a",
+      "affinity": 0.0004,
+      "energy": 0.3334
+    },
+    "/home/user/audio/casino143.flac": {
+      "title": "casino143",
+      "artist": "IVOXYGEN",
+      "source": "/home/user/audio/casino143.flac",
+      "affinity": 0.0001,
+      "energy": 0.7299
+    },
+    "/home/user/audio/metal_face.m4a": {
+      "title": "Metal Face",
+      "artist": "Chubs, Northside Lord, Dusty Renoylds",
+      "source": "/home/user/audio/metal_face.m4a",
+      "affinity": 0.0001,
+      "energy": 0.5067
+    },
+    "/home/user/audio/johnny_ps_caddy.m4a": {
+      "title": "Johnny P's Caddy",
+      "artist": "Benny the Butcher, J. Cole",
+      "source": "/home/user/audio/johnny_ps_caddy.m4a",
+      "affinity": 0.0,
+      "energy": 0.2873
+    },
+    "/home/user/audio/boom_the_roots.m4a": {
+      "title": "BOOM!",
+      "artist": "The Roots, Dice Raw",
+      "source": "/home/user/audio/boom_the_roots.m4a",
+      "affinity": 0.0,
+      "energy": 0.6601
+    },
+    "/home/user/audio/untitled_piano.opus": {
+      "title": "Untitled",
+      "artist": "P.I.A.N.O",
+      "source": "/home/user/audio/untitled_piano.opus",
+      "affinity": 0.0001,
+      "energy": 0.4193
+    },
+    "/home/user/audio/noloveworld.flac": {
+      "title": "NoLoveWorld",
+      "artist": "Gutterpink",
+      "source": "/home/user/audio/noloveworld.flac",
+      "affinity": 0.0,
+      "energy": 0.4319
+    },
+    "/home/user/audio/peroxide.flac": {
+      "title": "peroxide",
+      "artist": "pandi",
+      "source": "/home/user/audio/peroxide.flac",
+      "affinity": 0.0003,
+      "energy": 0.3651
+    },
+    "/home/user/audio/boo.flac": {
+      "title": "boo",
+      "artist": "J. Robb",
+      "source": "/home/user/audio/boo.flac",
+      "affinity": 0.0002,
+      "energy": 0.505
+    },
+    "/home/user/audio/hibiscus.flac": {
+      "title": "Hibiscus",
+      "artist": "Carré, Bbyafricka",
+      "source": "/home/user/audio/hibiscus.flac",
+      "affinity": 0.0003,
+      "energy": 0.4148
+    },
+    "/home/user/audio/stay_alive.m4a": {
+      "title": "stay alive",
+      "artist": "shortfatty",
+      "source": "/home/user/audio/stay_alive.m4a",
+      "affinity": 0.0001,
+      "energy": 0.7431
+    },
+    "/home/user/audio/noid.m4a": {
+      "title": "noid.",
+      "artist": "anbuu",
+      "source": "/home/user/audio/noid.m4a",
+      "affinity": 0.0,
+      "energy": 0.3501
+    },
+    "/home/user/audio/new_noise.m4a": {
+      "title": "new noise.",
+      "artist": "antikvng",
+      "source": "/home/user/audio/new_noise.m4a",
+      "affinity": -0.0001,
+      "energy": 0.8002
+    },
+    "/home/user/audio/rage.m4a": {
+      "title": "rage",
+      "artist": "antikvng",
+      "source": "/home/user/audio/rage.m4a",
+      "affinity": 0.0002,
+      "energy": 0.7926
+    },
+    "/home/user/audio/unsainted.mp3": {
+      "title": "unsainted (antikvng remix)",
+      "artist": "antikvng, Slipknot",
+      "source": "/home/user/audio/unsainted.mp3",
+      "affinity": 0.0,
+      "energy": 0.8021
+    },
+    "/home/user/audio/black.mp3": {
+      "title": "black",
+      "artist": "antikvng, bsterthegawd",
+      "source": "/home/user/audio/black.mp3",
+      "affinity": 0.0001,
+      "energy": 0.7902
+    },
+    "/home/user/audio/resonance.flac": {
+      "title": "Resonance",
+      "artist": "HOME",
+      "source": "/home/user/audio/resonance.flac",
+      "affinity": 0.0,
+      "energy": 0.0061
+    },
+    "/home/user/audio/badburn.m4a": {
+      "title": "BADBURN",
+      "artist": "antikvng",
+      "source": "/home/user/audio/badburn.m4a",
+      "affinity": 0.0,
+      "energy": 0.8185
+    },
+    "/home/user/audio/heave_the_darkness.m4a": {
+      "title": "HEAVE THE DARKNESS",
+      "artist": "antikvng",
+      "source": "/home/user/audio/heave_the_darkness.m4a",
+      "affinity": -0.0002,
+      "energy": 0.8111
+    },
+    "/home/user/audio/human.m4a": {
+      "title": "Human.",
+      "artist": "TXNSHI",
+      "source": "/home/user/audio/human.m4a",
+      "affinity": 0.0005,
+      "energy": 0.4799
+    },
+    "/home/user/audio/used.flac": {
+      "title": "used",
+      "artist": "I'm Slow., moshee",
+      "source": "/home/user/audio/used.flac",
+      "affinity": 0.0,
+      "energy": 0.7251
+    },
+    "/home/user/audio/they_shouldnt_have_woke_me_up.m4a": {
+      "title": "THEY SHOULDN'T HAVE WOKE ME UP",
+      "artist": "donovan",
+      "source": "/home/user/audio/they_shouldnt_have_woke_me_up.m4a",
+      "affinity": 0.0,
+      "energy": 0.6587
+    },
+    "/home/user/audio/raw.m4a": {
+      "title": "RAW",
+      "artist": "PULSE",
+      "source": "/home/user/audio/raw.m4a",
+      "affinity": 0.0006,
+      "energy": 0.3972
+    },
+    "/home/user/audio/unfinished_helix_sample_challenge.mp3": {
+      "title": "unfinished helix sample challenge",
+      "artist": "thatprod",
+      "source": "/home/user/audio/unfinished_helix_sample_challenge.mp3",
+      "affinity": 0.0011,
+      "energy": 0.3854
+    },
+    "/home/user/audio/despise_2.m4a": {
+      "title": "despise 2",
+      "artist": "antikvng",
+      "source": "/home/user/audio/despise_2.m4a",
+      "affinity": 0.0,
+      "energy": 0.8079
+    },
+    "/home/user/audio/disruption.m4a": {
+      "title": "disruption",
+      "artist": "hooptie, kyuzi, antikvng",
+      "source": "/home/user/audio/disruption.m4a",
+      "affinity": -0.0001,
+      "energy": 0.8895
+    },
+    "/home/user/audio/anima_nera.m4a": {
+      "title": "ANIMA NERA",
+      "artist": "antikvng",
+      "source": "/home/user/audio/anima_nera.m4a",
+      "affinity": -0.0001,
+      "energy": 0.8298
+    },
+    "/home/user/audio/devils_reject.m4a": {
+      "title": "devils reject",
+      "artist": "KEDALOS, antikvng",
+      "source": "/home/user/audio/devils_reject.m4a",
+      "affinity": 0.0,
+      "energy": 0.8054
+    },
+    "/home/user/audio/enjoy_yourself.flac": {
+      "title": "enjoy yourself",
+      "artist": "tayo",
+      "source": "/home/user/audio/enjoy_yourself.flac",
+      "affinity": 0.0,
+      "energy": 0.7132
+    },
+    "/home/user/audio/life_imitates_life.flac": {
+      "title": "life imitates life",
+      "artist": "quannnic",
+      "source": "/home/user/audio/life_imitates_life.flac",
+      "affinity": 0.0,
+      "energy": 0.7148
+    },
+    "/home/user/audio/breakmyheart.m4a": {
+      "title": "breakmyheart.",
+      "artist": "Willix",
+      "source": "/home/user/audio/breakmyheart.m4a",
+      "affinity": -0.0002,
+      "energy": 0.8537
+    },
+    "/home/user/audio/error.m4a": {
+      "title": "エラー.｡❅",
+      "artist": "Willix",
+      "source": "/home/user/audio/error.m4a",
+      "affinity": 0.0006,
+      "energy": 0.3797
+    },
+    "/home/user/audio/in_my_room.m4a": {
+      "title": "In My Room",
+      "artist": "JULIA WOLF",
+      "source": "/home/user/audio/in_my_room.m4a",
+      "affinity": 0.0,
+      "energy": 0.7137
+    },
+    "/home/user/audio/wiege.flac": {
+      "title": "Wiege",
+      "artist": "BL8M, 6FU",
+      "source": "/home/user/audio/wiege.flac",
+      "affinity": 0.0003,
+      "energy": 0.1493
+    },
+    "/home/user/audio/tower_of_memories.flac": {
+      "title": "tower of memories",
+      "artist": "ivri",
+      "source": "/home/user/audio/tower_of_memories.flac",
+      "affinity": 0.0,
+      "energy": 0.714
+    },
+    "/home/user/audio/dont_go.m4a": {
+      "title": "Don't Go",
+      "artist": "Skrillex, Justin Bieber, Don Toliver",
+      "source": "/home/user/audio/dont_go.m4a",
+      "affinity": -0.0001,
+      "energy": 0.6277
+    },
+    "/home/user/audio/potato_salad.m4a": {
+      "title": "Potato Salad",
+      "artist": "Tyler The Creator, A$ap Rocky",
+      "source": "/home/user/audio/potato_salad.m4a",
+      "affinity": 0.0,
+      "energy": 0.2907
+    },
+    "/home/user/audio/one_out_of_six.opus": {
+      "title": "one out of six",
+      "artist": "Kogeru",
+      "source": "/home/user/audio/one_out_of_six.opus",
+      "affinity": 0.0002,
+      "energy": 0.8457
+    },
+    "/home/user/audio/etnik_teknik.flac": {
+      "title": "Etnik Teknik",
+      "artist": "ILLAG",
+      "source": "/home/user/audio/etnik_teknik.flac",
+      "affinity": -0.0002,
+      "energy": 0.4753
+    },
+    "/home/user/audio/poison.flac": {
+      "title": "poison.",
+      "artist": "District The Maid",
+      "source": "/home/user/audio/poison.flac",
+      "affinity": -0.0004,
+      "energy": 0.8988
+    },
+    "/home/user/audio/hell_of_a_thing.flac": {
+      "title": "Hell Of A Thing",
+      "artist": "foxwedding",
+      "source": "/home/user/audio/hell_of_a_thing.flac",
+      "affinity": 0.0002,
+      "energy": 0.2402
+    },
+    "/home/user/audio/ivory.flac": {
+      "title": "Ivory",
+      "artist": "Topback",
+      "source": "/home/user/audio/ivory.flac",
+      "affinity": 0.0005,
+      "energy": 0.2338
+    },
+    "/home/user/audio/on_edge.opus": {
+      "title": "ON EDGE.",
+      "artist": "yaguru, bsterthegawd, antikvng",
+      "source": "/home/user/audio/on_edge.opus",
+      "affinity": -0.0001,
+      "energy": 0.8199
+    },
+    "/home/user/audio/final_destination.opus": {
+      "title": "Final Destination",
+      "artist": "Lenny, bsterthegawd",
+      "source": "/home/user/audio/final_destination.opus",
+      "affinity": 0.0001,
+      "energy": 0.7949
+    },
+    "/home/user/audio/patient_lips.m4a": {
+      "title": "Patient Lips",
+      "artist": "Geoxor",
+      "source": "/home/user/audio/patient_lips.m4a",
+      "affinity": 0.0002,
+      "energy": 0.7592
+    },
+    "/home/user/audio/hellraisers.flac": {
+      "title": "Hellraisers",
+      "artist": "Devilish Trio",
+      "source": "/home/user/audio/hellraisers.flac",
+      "affinity": 0.0,
+      "energy": 0.4365
+    },
+    "/home/user/audio/replica.flac": {
+      "title": "Replica",
+      "artist": "Oneohtrix Point Never",
+      "source": "/home/user/audio/replica.flac",
+      "affinity": 0.0,
+      "energy": 0.004
+    },
+    "/home/user/audio/i_am_a_fool_to_want_you_live_in_paris.opus": {
+      "title": "I Am a Fool To Want You (Live in Paris)",
+      "artist": "Chet Baker",
+      "source": "/home/user/audio/i_am_a_fool_to_want_you_live_in_paris.opus",
+      "affinity": 0.0,
+      "energy": 0.0
+    },
+    "/home/user/audio/four_ton_mantis.mp3": {
+      "title": "Four Ton Mantis",
+      "artist": "Amon Tobin",
+      "source": "/home/user/audio/four_ton_mantis.mp3",
+      "affinity": -0.0002,
+      "energy": 0.4266
+    },
+    "/home/user/audio/la_petite_fille_de_la_mer.opus": {
+      "title": "La petite fille de la mer",
+      "artist": "Vangelis",
+      "source": "/home/user/audio/la_petite_fille_de_la_mer.opus",
+      "affinity": 0.0,
+      "energy": 0.002
+    },
+    "/home/user/audio/runway.m4a": {
+      "title": "Runway",
+      "artist": "Lady Gaga, Doechii",
+      "source": "/home/user/audio/runway.m4a",
+      "affinity": 0.0,
+      "energy": 0.6209
+    },
+    "/home/user/audio/hold_the_toy.flac": {
+      "title": "HOLD THE TOY",
+      "artist": "BLOODGROUND",
+      "source": "/home/user/audio/hold_the_toy.flac",
+      "affinity": 0.0001,
+      "energy": 0.4932
+    },
+    "/home/user/audio/firestarter.m4a": {
+      "title": "FIRESTARTER",
+      "artist": "K/DA, Mimi Webb, MIYEON, SOYEON, Sophie Powers",
+      "source": "/home/user/audio/firestarter.m4a",
+      "affinity": 0.0002,
+      "energy": 0.7696
+    },
+    "/home/user/audio/sugar_on_the_wound.opus": {
+      "title": "傷口にお砂糖 (Sugar on the Wound)",
+      "artist": "CARAMEL CANDiD",
+      "source": "/home/user/audio/sugar_on_the_wound.opus",
+      "affinity": 0.0,
+      "energy": 0.7143
+    },
+    "/home/user/audio/cant_sleep_vanic_remix.m4a": {
+      "title": "Can't Sleep (Vanic Remix)",
+      "artist": "K.Flay, Vanic",
+      "source": "/home/user/audio/cant_sleep_vanic_remix.m4a",
+      "affinity": 0.0001,
+      "energy": 0.7488
+    },
+    "/home/user/audio/lhomme_methode.m4a": {
+      "title": "L'homme méthode",
+      "artist": "Freeze Corleone",
+      "source": "/home/user/audio/lhomme_methode.m4a",
+      "affinity": 0.0001,
+      "energy": 0.5101
+    },
+    "/home/user/audio/streets_dont_change.m4a": {
+      "title": "Streets Don't Change",
+      "artist": "The Alchemist, Conway the Machine",
+      "source": "/home/user/audio/streets_dont_change.m4a",
+      "affinity": 0.0,
+      "energy": 0.2943
+    }
+  }
+}
