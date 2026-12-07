@@ -14986,5 +14986,21 @@
         "source": "/home/user/audio/hypnotize.m4a",
         "cover": "/home/user/image/the_core.jpg",
         "lyrics": "/home/user/text/hypnotize.txt"
-    }
+    },
+    {
+        "title": "Pressha",
+        "author": ["Jill Scott"],
+        "producer": ["Jill Scott", "Adam Blackstone", "Vincent \"VT\" Tolan"],
+        "album": "To Whom This May Concern",
+        "queue": 8,
+        "date": "09/01/2026",
+        "attributes": ["neo-soul", "r&b"],
+        "language": "english",
+        "tempo": "77 bpm",
+        "key": "F minor",
+        "url": ["https://youtu.be/CCunGTSZe0o", "https://music.apple.com/us/song/pressha/1861386213"],
+        "source": "/home/user/audio/pressha.m4a",
+        "cover": "/home/user/image/to_whom_this_may_concern.webp",
+        "lyrics": "/home/user/text/pressha.txt"
+    }   
 ]
