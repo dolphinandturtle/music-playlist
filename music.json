@@ -15018,5 +15018,21 @@
         "source": "/home/user/audio/look_up_kid.m4a",
         "cover": "/home/user/image/a_girl_who_cried_red.jpg",
         "lyrics": "/home/user/text/look_up_kid.txt"
+    },
+    {
+        "title": "Nate",
+        "author": ["Vince Staples", "James Fauntleroy"],
+        "producer": "Scoop DeVille",
+        "album": "Shyne Coldchain II",
+        "queue": 7,
+        "date": "20/02/2014",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "88 bpm",
+        "key": "Ab minor",
+        "url": "https://youtu.be/snYU9NRCbRs",
+        "source": "/home/user/audio/nate.mp3",
+        "cover": "/home/user/image/shyne_coldchain_2.jpg",
+        "lyrics": "/home/user/text/nate.txt"
     }
 ]
