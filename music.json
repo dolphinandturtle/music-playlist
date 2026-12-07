@@ -15002,5 +15002,21 @@
         "source": "/home/user/audio/pressha.m4a",
         "cover": "/home/user/image/to_whom_this_may_concern.webp",
         "lyrics": "/home/user/text/pressha.txt"
-    }   
+    },
+    {
+        "title": "Look Up Kid",
+        "author": "Princess Nokia",
+        "producer": ["Elijah Rawk", "Tony Seltzer"],
+        "album": "A Girl Cried Red",
+        "queue": 4,
+        "date": "13/04/2018",
+        "attributes": ["rock", "alternative"],
+        "language": "english",
+        "tempo": "TODO bpm",
+        "key": "TODO",
+        "url": ["https://youtu.be/kCe0OMYuDYc", "https://music.apple.com/us/song/look-up-kid/1363163313", "https://soundcloud.com/princessnokia92/look-up-kid"],
+        "source": "/home/user/audio/look_up_kid.m4a",
+        "cover": "/home/user/image/a_girl_who_cried_red.jpg",
+        "lyrics": "/home/user/text/look_up_kid.txt"
+    }
 ]
