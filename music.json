@@ -15253,5 +15253,21 @@
         "source": "/home/user/audio/lovers_rock.flac",
         "cover": "/home/user/image/french_exit.jpg",
         "lyrics": "/home/user/text/lovers_rock.txt"
+    },
+    {
+        "title": "Ease",
+        "author": "Whirr",
+        "producer": "Will Yip",
+        "album": "Whirr & Nothing",
+        "queue": 1,
+        "date": "17/11/2014",
+        "attributes": ["rock", "shoegaze"],
+        "language": "english",
+        "tempo": "159 bpm",
+        "key": "E minor",
+        "url": ["https://youtu.be/xnaxp24_bfM", "https://music.apple.com/us/album/whirr-nothing-ep/1738925349", "https://whirrband.bandcamp.com/track/whirr-ease"],
+        "source": "/home/user/audio/ease.flac",
+        "cover": "/home/user/image/whirr_and_nothing.jpg",
+        "lyrics": "/home/user/text/ease.txt"
     }
 ]
