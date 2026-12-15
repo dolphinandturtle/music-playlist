@@ -15176,5 +15176,19 @@
         "source": "/home/user/audio/fuck_you.m4a",
         "cover": "/home/user/image/its_not_me_its_you.jpg",
         "lyrics": "/home/user/text/fuck_you.txt"
+    },
+    {
+        "title": "Burning House",
+        "author": "Julia Wolf",
+        "producer": "Scro",
+        "date": "31/10/2023",
+        "attributes": ["rock", "alternative"],
+        "language": "english",
+        "tempo": "80 bpm",
+        "key": "A# minor",
+        "url": ["https://youtu.be/sgHDnLwCIik", "https://music.apple.com/us/song/burning-house/1791850570"],
+        "source": "/home/user/audio/burning_house.m4a",
+        "cover": "/home/user/image/burning_house.png",
+        "lyrics": "/home/user/text/burning_house.txt"
     }
 ]
