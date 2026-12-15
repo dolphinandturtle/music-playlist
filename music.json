@@ -15050,5 +15050,21 @@
         "source": "/home/user/audio/eggz.m4a",
         "cover": "/home/user/image/hitler_wears_hermes_2.jpg",
         "lyrics": "/home/user/text/eggz.txt"
+    },
+    {
+        "title": "Far Away",
+        "author": ["Yebba", "A$AP Rocky"],
+        "producer": ["Mark Ronson", "Yebba", "Ricky Damian", "Hector Delgado"],
+        "album": "Dawn",
+        "queue": 5,
+        "date": "10/09/2021",
+        "attributes": ["r&b", "hip-hop"],
+        "language": "english",
+        "tempo": "88 bpm",
+        "key": "F# minor",
+        "url": ["https://youtu.be/Qu1aFh8Cw-M", "https://music.apple.com/us/song/far-away-feat-a%24ap-rocky/1582539792"],
+        "source": "/home/user/audio/far_away.m4a",
+        "cover": "/home/user/image/dawn.png",
+        "lyrics": "/home/user/text/far_away.txt"
     }
 ]
