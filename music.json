@@ -15221,5 +15221,21 @@
         "url": ["https://youtu.be/12RqLzE3gtg", "https://music.apple.com/us/album/the-king-of-beats-vol-2-lost-scrolls/1783428705"],
         "source": "/home/user/audio/jay_dee_43_instrumental.m4a",
         "cover": "/home/user/image/the_king_of_beats_vol_2_lost_scrolls.jpg"
+    },
+    {
+        "title": "Mama's Boy",
+        "author": "Dominic Fike",
+        "producer": ["Dominic Fike", "Jim-E Stack", "Henry Kwapis", "Devin Workman", "Sam Homaee"],
+        "album": "Sunburn",
+        "queue": 13,
+        "date": "23/06/2023",
+        "attributes": ["alternative", "indie pop"],
+        "language": "english",
+        "tempo": "79 bpm",
+        "key": "A major",
+        "url": ["https://youtu.be/h2zAu4S1-jg", "https://music.apple.com/it/song/mamas-boy/1694067451", "https://dominicfike.bandcamp.com/track/mamas-boy"],
+        "source": "/home/user/audio/mamas_boy.flac",
+        "cover": "/home/user/image/sunburn.jpg",
+        "lyrics": "/home/user/text/mamas_boy.txt"
     }
 ]
