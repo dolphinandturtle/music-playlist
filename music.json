@@ -15098,5 +15098,21 @@
         "source": "/home/user/audio/november_has_come.m4a",
         "cover": "/home/user/image/demon_days.jpg",
         "lyrics": "/home/user/text/november_has_come.txt"
+    },
+    {
+        "title": "OOOUUU",
+        "author": "Young M.A",
+        "producer": "U-Dub of NY Bangers",
+        "album": "Herstory",
+        "queue": 7,
+        "date": "12/05/2016",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "166 bpm",
+        "key": "G major",
+        "url": ["https://youtu.be/WZjUuL7MVkM", "https://music.apple.com/kg/song/ooouuu/1230171310", "https://soundcloud.com/youngma/young-ma-ooouuu-1"],
+        "source": "/home/user/audio/ooouuu.m4a",
+        "cover": "/home/user/image/herstory.jpg",
+        "lyrics": "/home/user/text/ooouuu.txt"
     }
 ]
