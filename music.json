@@ -15114,5 +15114,21 @@
         "source": "/home/user/audio/ooouuu.m4a",
         "cover": "/home/user/image/herstory.jpg",
         "lyrics": "/home/user/text/ooouuu.txt"
+    },
+    {
+        "title": "The Taste of Sick",
+        "author": "Helen 55",
+        "producer": "Brian Hall",
+        "album": "Amped",
+        "queue": 10,
+        "date": "21/01/2000",
+        "attributes": ["alternative metal", "nu metal", "post-hardcore"],
+        "language": "english",
+        "tempo": "75 bpm",
+        "key": "F major",
+        "url": ["https://youtu.be/lNs-1AgQcqo", "https://music.apple.com/us/song/the-taste-of-sick/212596894"],
+        "source": "/home/user/audio/the_taste_of_sick.m4a",
+        "cover": "/home/user/image/amped.jpg",
+        "lyrics": "/home/user/text/the_taste_of_sick.txt"
     }
 ]
