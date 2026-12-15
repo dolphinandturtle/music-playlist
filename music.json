@@ -15206,5 +15206,20 @@
         "source": "/home/user/audio/dangerous_grounds.m4a",
         "cover": "/home/user/image/tical_2000_judgement_day.jpg",
         "lyrics": "/home/user/text/dangerous_grounds.txt"
+    },
+    {
+        "title": "Jay Dee 43 (Instrumental)",
+        "author": "J Dilla",
+        "producer": "J Dilla",
+        "album": "The King of Beats, Vol 2: Lost Scrolls",
+        "queue": 5,
+        "date": "19/02/2016",
+        "attributes": ["hip-hop", "instrumental"],
+        "language": "instrumental",
+        "tempo": "180 bpm",
+        "key": "G# minor",
+        "url": ["https://youtu.be/12RqLzE3gtg", "https://music.apple.com/us/album/the-king-of-beats-vol-2-lost-scrolls/1783428705"],
+        "source": "/home/user/audio/jay_dee_43_instrumental.m4a",
+        "cover": "/home/user/image/the_king_of_beats_vol_2_lost_scrolls.jpg"
     }
 ]
