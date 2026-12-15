@@ -15190,5 +15190,21 @@
         "source": "/home/user/audio/burning_house.m4a",
         "cover": "/home/user/image/burning_house.png",
         "lyrics": "/home/user/text/burning_house.txt"
+    },
+    {
+        "title": "Dangerous Grounds",
+        "author": ["Method Man", "Streetlife", "True Master"],
+        "producer": "True Master",
+        "album": "Tical 2000: Judgement Day",
+        "queue": 4,
+        "date": "17/11/1998",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "95 bpm",
+        "key": "A# minor",
+        "url": ["https://youtu.be/jLN_rd9ewE0", "https://music.apple.com/us/song/dangerous-ground/1440843058"],
+        "source": "/home/user/audio/dangerous_grounds.m4a",
+        "cover": "/home/user/image/tical_2000_judgement_day.jpg",
+        "lyrics": "/home/user/text/dangerous_grounds.txt"
     }
 ]
