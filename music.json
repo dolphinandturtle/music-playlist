@@ -15034,5 +15034,21 @@
         "source": "/home/user/audio/nate.mp3",
         "cover": "/home/user/image/shyne_coldchain_2.jpg",
         "lyrics": "/home/user/text/nate.txt"
+    },
+    {
+        "title": "Eggz",
+        "author": "Westside Gunn",
+        "producer": "Daringer",
+        "album": "Hitler Wears Hermes 2",
+        "queue": 3,
+        "date": "22/09/2014",
+        "attributes": ["hiphop", "rap"],
+        "language": "english",
+        "tempo": "78 bpm",
+        "key": "A minor",
+        "url": ["https://youtu.be/-byjE_CgpU4", "https://music.apple.com/us/song/eggz/1395650943"],
+        "source": "/home/user/audio/eggz.m4a",
+        "cover": "/home/user/image/hitler_wears_hermes_2.jpg",
+        "lyrics": "/home/user/text/eggz.txt"
     }
 ]
