@@ -15066,5 +15066,21 @@
         "source": "/home/user/audio/far_away.m4a",
         "cover": "/home/user/image/dawn.png",
         "lyrics": "/home/user/text/far_away.txt"
+    },
+    {
+        "title": "Let It Rain",
+        "author": "Cypress Hill",
+        "producer": "DJ Muggs",
+        "album": "Cypress Hill III: Temples of Boom",
+        "queue": 14,
+        "date": "31/10/1995",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "96 bpm",
+        "key": "A major",
+        "url": ["https://youtu.be/aEY_adZAIzs", "https://music.apple.com/ca/song/let-it-rain/162249389"],
+        "source": "/home/user/audio/let_it_rain.m4a",
+        "cover": "/home/user/image/temples_of_boom.jpg",
+        "lyrics": "/home/user/text/let_it_rain.txt"
     }
 ]
