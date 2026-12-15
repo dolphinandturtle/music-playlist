@@ -15237,5 +15237,21 @@
         "source": "/home/user/audio/mamas_boy.flac",
         "cover": "/home/user/image/sunburn.jpg",
         "lyrics": "/home/user/text/mamas_boy.txt"
+    },
+    {
+        "title": "Lovers Rock",
+        "author": ["TV Girl", "Brad Petering"],
+        "producer": ["Jason Wyman", "Brad Petering", "TV Girl"],
+        "album": "French Exit",
+        "queue": 9,
+        "date": "05/06/2014",
+        "attributes": ["indie pop"],
+        "language": "english",
+        "tempo": "105 bpm",
+        "key": "F minor",
+        "url": ["https://youtu.be/j_sG_Juncn8", "https://music.apple.com/gb/song/lovers-rock/1623929730", "https://tvgirl.bandcamp.com/track/lovers-rock"],
+        "source": "/home/user/audio/lovers_rock.flac",
+        "cover": "/home/user/image/french_exit.jpg",
+        "lyrics": "/home/user/text/lovers_rock.txt"
     }
 ]
