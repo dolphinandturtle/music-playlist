@@ -15082,5 +15082,21 @@
         "source": "/home/user/audio/let_it_rain.m4a",
         "cover": "/home/user/image/temples_of_boom.jpg",
         "lyrics": "/home/user/text/let_it_rain.txt"
+    },
+    {
+        "title": "November Has Come",
+        "author": ["Gorillaz", "MF DOOM"],
+        "producer": ["Danger Mouse", "James Dring", "Jason Cox"],
+        "album": "Demon Days",
+        "queue": 9,
+        "date": "11/05/2005",
+        "attributes": ["hip-hop"],
+        "language": "english",
+        "tempo": "84 bpm",
+        "key": "G major",
+        "url": ["https://youtu.be/uGgUoA443_A", "https://music.apple.com/it/song/november-has-come/850571382"],
+        "source": "/home/user/audio/november_has_come.m4a",
+        "cover": "/home/user/image/demon_days.jpg",
+        "lyrics": "/home/user/text/november_has_come.txt"
     }
 ]
