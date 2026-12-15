@@ -15160,5 +15160,21 @@
         "url": ["https://youtu.be/n2tZlTMTjVc", "https://music.apple.com/us/album/numb/1334853828?i=1334853848", "https://soundcloud.com/clammyclams/numb-unreleased"],
         "source": "/home/user/audio/numb.m4a",
         "cover": "/home/user/image/instrumentals.png"
+    },
+    {
+        "title": "Fuck You",
+        "author": "Lily Allen",
+        "producer": "Greg Kurstin",
+        "album": "It's Not Me, It's You",
+        "queue": 8,
+        "date": "04/02/2009",
+        "attributes": ["pop", "dance-pop"],
+        "language": "english",
+        "tempo": "130 bpm",
+        "key": "C# minor",
+        "url": ["https://youtu.be/KR4qArdHhls", "https://music.apple.com/jp/song/fuck-you/731920091?l=en-US"],
+        "source": "/home/user/audio/fuck_you.m4a",
+        "cover": "/home/user/image/its_not_me_its_you.jpg",
+        "lyrics": "/home/user/text/fuck_you.txt"
     }
 ]
