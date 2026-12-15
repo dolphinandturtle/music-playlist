@@ -15282,5 +15282,16 @@
         "url": ["https://youtu.be/hM9G73ntxfM", "https://music.apple.com/us/album/night-moves-ep/1831125915", "https://soundcloud.com/hipdozer/apollo-brown-night-moves", "https://hipdozer.bandcamp.com/album/night-moves"],
         "source": "/home/user/audio/night_moves.flac",
         "cover": "/home/user/image/night_moves.jpg"
+    },
+    {
+        "title": "Aaahhh (Instrumental)",
+        "author": "J Dilla",
+        "album": "Lost Tapes, Reels + More",
+        "queue": 8,
+        "date": "10/04/2013",
+        "attributes": ["hiphop", "instrumental"],
+        "url": ["https://youtu.be/qMv6TSBoxDw", "https://music.apple.com/us/song/aaahhh-instrumental/1783431207", "https://mahoganimusic.bandcamp.com/album/lost-tapes-reels-more"],
+        "source": "/home/user/audio/aahhh.flac",
+        "cover": "/home/user/image/lost_tapes_reels_more.png"
     }
 ]
