@@ -15130,5 +15130,21 @@
         "source": "/home/user/audio/the_taste_of_sick.m4a",
         "cover": "/home/user/image/amped.jpg",
         "lyrics": "/home/user/text/the_taste_of_sick.txt"
+    },
+    {
+        "title": "Finally Moving",
+        "author": "Pretty Lights",
+        "producer": ["Derek Vincent Smith", "Michal Menert"],
+        "album": "Taking Up Your Precious Time",
+        "queue": 4,
+        "date": "23/10/2006",
+        "attributes": ["electronic", "soul", "chill"],
+        "language": "english",
+        "tempo": "100 bpm",
+        "key": "C# minor",
+        "url": ["https://youtu.be/rSW-L4kXun8", "https://music.apple.com/us/song/finally-moving/294600655"],
+        "source": "/home/user/audio/finally_moving.m4a",
+        "cover": "/home/user/image/taking_up_your_precious_time.avif",
+        "lyrics": "/home/user/text/finally_moving.txt"
     }
 ]
